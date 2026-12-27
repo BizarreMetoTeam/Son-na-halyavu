@@ -12,11 +12,11 @@
 
 ## Завантажити
 
-Збірки лежать у [Releases](https://github.com/BizarreMetoTeam/Son-na-halyavu/releases/latest):
+Збірки лежать у теці [zbirky](https://github.com/BizarreMetoTeam/Son-na-halyavu/tree/main/zbirky):
 
-- **Linux (x86_64):** [son-na-halyavu-linux-x86_64.tar.gz](https://github.com/BizarreMetoTeam/Son-na-halyavu/releases/latest/download/son-na-halyavu-linux-x86_64.tar.gz).
+- **Linux (x86_64):** [son-na-halyavu-linux-x86_64.tar.gz](https://github.com/BizarreMetoTeam/Son-na-halyavu/raw/main/zbirky/son-na-halyavu-linux-x86_64.tar.gz).
   Розпакуй і запусти `./son-na-halyavu`.
-- **Android 9+ (64-бітний ARM):** [son-na-halyavu.apk](https://github.com/BizarreMetoTeam/Son-na-halyavu/releases/latest/download/son-na-halyavu.apk).
+- **Android 9+ (64-бітний ARM):** [son-na-halyavu.apk](https://github.com/BizarreMetoTeam/Son-na-halyavu/raw/main/zbirky/son-na-halyavu.apk).
   Дозволь встановлення з невідомих джерел. **Обов'язково потрібен геймпад** (Bluetooth чи USB),
   сенсорного керування поки нема.
 
