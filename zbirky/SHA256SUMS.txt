@@ -1,0 +1,4 @@
+7167038bc8591fa8820a00e8935f83ffc2fae6d510085e391a31b8d6734eae3c  son-na-halyavu-linux-x86_64.tar.gz
+d0e3af2f2ed68c23cc6906d86cc3c0a90f52bc103a1a087edb7c3b393c6f1647  son-na-halyavu-web.zip
+7ce34fdb5a561a0d51f331952196ccf4648993aa40a41cca42b37d4e998785b2  son-na-halyavu-windows-x86_64.zip
+a3baa2d9aea2264728bf25195c23c493141596e24952543dd0484000af2e730d  son-na-halyavu.apk
